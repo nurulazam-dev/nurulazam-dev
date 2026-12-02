@@ -1,7 +1,4 @@
-<div> 
 
-<a href="https://instagram.com/nurulazam-dev" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-</div>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
