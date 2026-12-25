@@ -1,4 +1,4 @@
-<p align="left">
+
 <a href="https://twitter.com/nurulazam-dev"><img  src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/twitter.svg" height="30" width="40" /></a>
  <img align="center" src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/linked-in-alt.svg" alt="nurulazam-dev" height="30" width="40" /></a>
   <a href="https://fb.com/nurulazam.dev" target="blank"><img align="center" src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/facebook.svg" alt="nurulazam.dev" height="30" width="40" /></a>
